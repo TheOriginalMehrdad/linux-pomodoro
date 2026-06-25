@@ -1,0 +1,9 @@
+{
+  "uuid": "linux-pomodoro@local",
+  "name": "Linux Pomodoro",
+  "description": "A lightweight panel Pomodoro timer for GNOME. A live MM:SS countdown in the top bar opens a dark popover with a scrubber, quick presets, and start/pause, and auto-cycles through focus and break phases. A faithful port of the macOS \"Pomo\" menu-bar app.",
+  "version-name": "1.0.0",
+  "shell-version": ["45", "46", "47", "48"],
+  "settings-schema": "org.gnome.shell.extensions.linux-pomodoro",
+  "url": "https://github.com/TheOriginalMehrdad/linux-pomodoro"
+}

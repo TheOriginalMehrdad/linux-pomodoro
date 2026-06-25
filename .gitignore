@@ -1,0 +1,27 @@
+# --- Build artifacts ---
+# Compiled GSettings schema (generated locally by glib-compile-schemas)
+schemas/gschemas.compiled
+
+# Packaged extension bundles
+*.shell-extension.zip
+*.zip
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- macOS ---
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Linux ---
+.directory
+.Trash-*
+
+# --- Logs ---
+*.log

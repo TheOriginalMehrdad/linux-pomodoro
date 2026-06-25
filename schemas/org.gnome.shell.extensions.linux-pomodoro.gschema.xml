@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.linux-pomodoro.menu-bar-mode">
+    <value nick="compact" value="0"/>
+    <value nick="expanded" value="1"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.linux-pomodoro"
+          path="/org/gnome/shell/extensions/linux-pomodoro/">
+
+    <key name="focus-minutes" type="i">
+      <default>25</default>
+      <range min="1" max="90"/>
+      <summary>Focus length (minutes)</summary>
+    </key>
+
+    <key name="short-break-minutes" type="i">
+      <default>5</default>
+      <range min="1" max="90"/>
+      <summary>Short break length (minutes)</summary>
+    </key>
+
+    <key name="long-break-minutes" type="i">
+      <default>15</default>
+      <range min="1" max="90"/>
+      <summary>Long break length (minutes)</summary>
+    </key>
+
+    <key name="sessions-per-long-break" type="i">
+      <default>4</default>
+      <range min="1" max="12"/>
+      <summary>Focus sessions per long break</summary>
+    </key>
+
+    <key name="presets" type="ai">
+      <default>[5, 10, 25]</default>
+      <summary>Quick-pick focus presets (minutes)</summary>
+    </key>
+
+    <key name="alarm-volume" type="d">
+      <default>0.7</default>
+      <range min="0.0" max="1.0"/>
+      <summary>Alarm volume (0..1)</summary>
+    </key>
+
+    <key name="auto-mute" type="b">
+      <default>true</default>
+      <summary>Automatically mute the alarm after 5 seconds</summary>
+    </key>
+
+    <key name="show-notifications" type="b">
+      <default>true</default>
+      <summary>Show a notification when a period is done</summary>
+    </key>
+
+    <key name="menu-bar-mode" enum="org.gnome.shell.extensions.linux-pomodoro.menu-bar-mode">
+      <default>'expanded'</default>
+      <summary>Panel indicator mode (compact icon or expanded countdown)</summary>
+    </key>
+
+    <key name="increase-contrast" type="b">
+      <default>false</default>
+      <summary>Increase contrast of the popover</summary>
+    </key>
+
+    <key name="auto-start-next-phase" type="b">
+      <default>true</default>
+      <summary>Automatically start the next phase</summary>
+    </key>
+  </schema>
+</schemalist>

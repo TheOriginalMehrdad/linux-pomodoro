@@ -1,0 +1,137 @@
+/* stylesheet.css
+ *
+ * Visual styling for Linux Pomodoro, mirroring the macOS Pomo design:
+ * a dark popover with a ruler scrubber, preset chips, phase tints, and a
+ * rounded-outline countdown pill in the panel.
+ */
+
+/* Panel pill (expanded mode): monospace countdown with a rounded outline,
+ * tinted by the panel foreground so it matches light/dark top bars. */
+.linux-pomodoro-pill {
+    font-family: monospace;
+    font-feature-settings: "tnum";
+    font-size: 12px;
+    padding: 1px 6px;
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+/* Popover card */
+.linux-pomodoro-card {
+    background-color: rgba(46, 46, 46, 1);   /* white 0.18 */
+    border-radius: 12px;
+    padding: 20px;
+    spacing: 16px;
+    min-width: 320px;
+    color: #ffffff;
+}
+
+.linux-pomodoro-card.high-contrast {
+    background-color: rgba(26, 26, 26, 1);   /* white 0.10 */
+}
+
+/* Header */
+.linux-pomodoro-header {
+    spacing: 8px;
+}
+
+.linux-pomodoro-phase {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Phase tints (Focus=orange, Short Break=teal, Long Break=blue) */
+.linux-pomodoro-focus { color: #ff9500; }
+.linux-pomodoro-short { color: #30b0c7; }
+.linux-pomodoro-long  { color: #0a84ff; }
+
+/* Session dots */
+.linux-pomodoro-dots {
+    spacing: 5px;
+    padding-top: 6px;
+}
+
+.linux-pomodoro-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.linux-pomodoro-dot.filled {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.linux-pomodoro-overflow {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 16px;
+    padding: 0 6px;
+}
+
+.linux-pomodoro-overflow:hover {
+    color: #ffffff;
+}
+
+/* Preset chips */
+.linux-pomodoro-chips {
+    spacing: 22px;
+    padding-top: 4px;
+}
+
+.linux-pomodoro-chip {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.85);
+    background: none;
+    padding: 2px 4px;
+}
+
+.linux-pomodoro-chip:hover {
+    color: #ffffff;
+}
+
+/* Divider */
+.linux-pomodoro-divider {
+    background-color: rgba(255, 255, 255, 0.12);
+    margin: 8px 0;
+}
+
+/* Overflow actions (Reset / Skip / Settings… / Quit) */
+.linux-pomodoro-actions {
+    spacing: 2px;
+    padding: 4px 0;
+}
+
+.linux-pomodoro-action {
+    color: #ffffff;
+    padding: 6px 8px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.linux-pomodoro-action:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Footer: start/pause + big countdown */
+.linux-pomodoro-footer {
+    spacing: 12px;
+    padding-top: 4px;
+}
+
+.linux-pomodoro-toggle {
+    font-size: 17px;
+    color: #ffffff;
+    background: none;
+}
+
+.linux-pomodoro-toggle:hover {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.linux-pomodoro-countdown {
+    font-size: 64px;
+    font-weight: 300;
+    font-family: monospace;
+    font-feature-settings: "tnum";
+    color: #ffffff;
+}
