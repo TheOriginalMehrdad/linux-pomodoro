@@ -5,6 +5,8 @@ macOS menu-bar app *Pomo*. A live `MM:SS` countdown sits in the top bar; click i
 to open a dark popover with a ruler scrubber, quick presets, and start/pause. It
 auto-cycles through focus and break phases and rings an alarm at zero.
 
+![Linux Pomodoro running in the GNOME top bar](docs/demo.gif)
+
 ## Features
 
 - **Classic Pomodoro cycle** — focus → short break → focus, with a long break
